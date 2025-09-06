@@ -1,0 +1,6 @@
+NAN ( Not A Number )
+None (for object data types)
+
+isNull()
+True -  NaN is missing
+false - value is present

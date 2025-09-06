@@ -1,0 +1,20 @@
+why we need pandas
+to understand the data 
+to read the data 
+to make decisions based on the data file 
+identify the problem 
+to fix error in the data
+
+
+head is used to print the data from the first 
+
+tail is used to print the data from the last 
+
+info()
+method
+
+1- number of rows and columns
+2- column name
+3- int64 float64 object
+4- non null counts
+5- memory usage of the data frame
